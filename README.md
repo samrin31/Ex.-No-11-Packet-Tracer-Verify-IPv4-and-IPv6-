@@ -1,5 +1,5 @@
 # Ex. No: 11 – Packet Tracer: Verify IPv4 and IPv6 Addressing
-# Date: ___________
+# Date: 09.12.2026
 ________________________________________<br>
 # Objective
 To configure, verify, and test dual-stack (IPv4 and IPv6) addressing on a Cisco Packet Tracer network topology.<br>
@@ -67,8 +67,22 @@ ________________________________________<br>
 ________________________________________
 # Output (Attach Screenshots)
 • ipconfig /all and ipv6config /all output for both PCs.<br>
+## ipconfig and ipv6congig output for PC1 :
+<img width="811" height="1042" alt="nip 1" src="https://github.com/user-attachments/assets/bbd570f3-1606-41d5-a1bd-019863d02649" />
+## ipconfig and ipv6congig output for PC2 :
+<img width="762" height="1035" alt="nip 2" src="https://github.com/user-attachments/assets/c8ee5a6f-a838-4bd7-9a09-e8eaf2ee41d5" />
+
 • Ping results for IPv4 and IPv6.<br>
+## Ping results for IPv4 and IPv6 in PC1 :
+<img width="652" height="418" alt="nip 3" src="https://github.com/user-attachments/assets/0d0ac60a-6464-4e65-9c07-2c6739360893" />
+## Ping results for IPv4 and IPv6 in PC2 :
+<img width="640" height="425" alt="nip 4" src="https://github.com/user-attachments/assets/87a9de5f-7695-4c4b-81cc-5eac0e494487" />
+
 • Traceroute results showing intermediate hops.<br>
+<img width="596" height="342" alt="nip 5" src="https://github.com/user-attachments/assets/9fe5f744-8afd-4c1a-9e32-d3c0c3fbf912" />
+<img width="697" height="342" alt="nip 6" src="https://github.com/user-attachments/assets/39ea9983-f2d9-4c76-a28d-eb7f31d89297" />
+<img width="1917" height="1078" alt="nip 7" src="https://github.com/user-attachments/assets/d2b64266-5e3f-4ef3-b498-74e4d0fd7740" />
+
 ________________________________________
 # Result
 The dual-stack IPv4 and IPv6 addressing scheme was successfully verified. Both addressing types achieved full connectivity between PC1 and PC2 through multiple routers, confirming correct configuration and routing.
